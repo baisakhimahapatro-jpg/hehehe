@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Game Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            margin-bottom: 30px;
+        }
+        .game-link {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 20px;
+            background-color: #333;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #fff;
+            width: 200px;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+        .game-link:hover {
+            background-color: #555;
+            transform: scale(1.05);
+        }
+        p {
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <h1>My Game Portal</h1>
+
+    <!-- Shooters -->
+    <a class="game-link" href="https://www.coolmathgames.com/0-time-shooter-3" target="_blank">Time Shooter 3</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-bowmaster-prelude" target="_blank">Bowmaster Prelude</a>
+
+    <!-- Platformers -->
+    <a class="game-link" href="https://www.coolmathgames.com/0-run-3" target="_blank">Run 3</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-money-movers" target="_blank">Money Movers</a>
+
+    <!-- Puzzle / Physics -->
+    <a class="game-link" href="https://www.coolmathgames.com/0-sugar-sugar" target="_blank">Sugar, Sugar</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-fireboy-and-watergirl-forest-temple" target="_blank">Fireboy & Watergirl</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-monster-blocks" target="_blank">Monster Blocks</a>
+
+    <!-- Time Management / Strategy -->
+    <a class="game-link" href="https://www.coolmathgames.com/0-papas-freezeria" target="_blank">Papa's Freezeria</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-blobs-tower-defense" target="_blank">Blobs Tower Defense</a>
+
+    <!-- Driving / Racing -->
+    <a class="game-link" href="https://www.coolmathgames.com/0-parking-fury-3d" target="_blank">Parking Fury 3D</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-moto-x3m" target="_blank">Moto X3M</a>
+
+    <!-- Brain / Logic -->
+    <a class="game-link" href="https://www.coolmathgames.com/0-candy-box" target="_blank">Candy Box</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-2048" target="_blank">2048</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-uno-online" target="_blank">UNO Online</a>
+
+    <!-- Fun / Quirky -->
+    <a class="game-link" href="https://www.coolmathgames.com/0-sushi-cat" target="_blank">Sushi Cat</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-fishy" target="_blank">Fishy</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-thing-thing-4" target="_blank">Thing Thing 4</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-bloxorz" target="_blank">Bloxorz</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-block-stacker" target="_blank">Block Stacker</a>
+    <a class="game-link" href="https://www.coolmathgames.com/0-tower-blox" target="_blank">Tower Bloxx</a>
+
+    <p>Click any game to play! All open in a new tab.</p>
+</body>
+</html>
